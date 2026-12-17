@@ -25,13 +25,15 @@
   <p>Diese Erklärung gilt für die Website Kopfkino Wissen und für die App Kopfkino Autopilot.</p>
 
   <h2>Verantwortlich</h2>
-  <p>Betreiber des Kanals Kopfkino Wissen, erreichbar unter <a href="mailto:wissenkopfkino@gmail.com">wissenkopfkino@gmail.com</a>.</p>
+  <p><span id="betreiber">Betreiber des Kanals Kopfkino Wissen, Österreich</span><br>
+  E-Mail: <a href="mailto:wissenkopfkino@gmail.com">wissenkopfkino@gmail.com</a><br>
+  Weitere Angaben im <a href="impressum.html">Impressum</a>.</p>
 
   <h2>Kopfkino Autopilot</h2>
   <p>Kopfkino Autopilot ist ein privates Werkzeug, das nur der Betreiber nutzt, um Videos auf seine eigenen Konten bei YouTube, TikTok und Instagram hochzuladen. Die App nutzt dafür ausschließlich die offiziellen Schnittstellen der Plattformen.</p>
   <ul>
     <li>Gespeichert werden nur die Zugangsschlüssel (OAuth-Token) der eigenen Konten, und zwar ausschließlich lokal auf dem Rechner des Betreibers.</li>
-    <li>Die App liest keine Kommentare, Nachrichten, Follower oder sonstigen Inhalte aus.</li>
+    <li>Die App liest über die Schnittstellen keine Kommentare, Nachrichten, Follower oder sonstigen Inhalte aus.</li>
     <li>Daten anderer Nutzer werden weder erhoben noch gespeichert noch an Dritte weitergegeben.</li>
   </ul>
 
@@ -43,6 +45,9 @@
 
   <h2>Instagram</h2>
   <p>Kopfkino Autopilot verwendet die Instagram Graph API von Meta, um Videos auf das eigene Instagram-Konto zu veröffentlichen. Dafür werden nur die Berechtigungen genutzt, die zum Finden des eigenen Kontos und der verknüpften Facebook-Seite und zum Veröffentlichen nötig sind. Es gelten die <a href="https://help.instagram.com/581066165581870">Nutzungsbedingungen von Instagram</a> und die <a href="https://www.facebook.com/privacy/policy">Datenschutzrichtlinie von Meta</a>.</p>
+
+  <h2 id="community">Kommentare und Follower</h2>
+  <p>Wer Videos des Kanals auf YouTube, TikTok oder Instagram kommentiert oder dem Kanal folgt, dessen öffentlicher Benutzername und Kommentar werden vom Betreiber gelesen, um Kommentare zu beantworten, zu liken und neuen Followern zurückzufolgen. Dabei hilft der KI-Assistent Claude der Anthropic PBC (USA). Dafür werden die öffentlich sichtbaren Kommentare an Anthropic in den USA übermittelt; es gilt die <a href="https://www.anthropic.com/legal/privacy">Datenschutzerklärung von Anthropic</a>. Rechtsgrundlage ist das berechtigte Interesse am Austausch mit den Zuschauern (Art. 6 Abs. 1 lit. f DSGVO). Ein kurzes Protokoll der Antworten wird lokal beim Betreiber gespeichert und nach spätestens 90 Tagen gelöscht. Es gelten außerdem die Datenschutzbestimmungen der jeweiligen Plattform. Du kannst der Verarbeitung jederzeit per E-Mail widersprechen.</p>
 
   <h2 id="data-deletion">Löschung von Daten</h2>
   <p>Der Zugriff der App kann jederzeit in den Konto-Einstellungen der jeweiligen Plattform entzogen werden. Danach löscht der Betreiber die lokal gespeicherten Zugangsschlüssel. Eine Löschung kannst du auch per E-Mail an die oben genannte Adresse verlangen. Sie wird innerhalb von 30 Tagen erledigt und bestätigt.</p>
@@ -57,5 +62,14 @@
     Stand: Dezember 2026 · <a href="./">Zur Startseite</a>
   </footer>
 </main>
+<script src="betreiber.js"></script>
+<script>
+  // Name und Anschrift stehen in betreiber.js, damit sie nur an einer Stelle gepflegt werden.
+  (function () {
+    var b = window.BETREIBER || {};
+    if (!b.name || !b.adresse || !b.ort) return;
+    document.getElementById("betreiber").textContent = [b.name, b.adresse, b.ort, "Österreich"].join(", ");
+  })();
+</script>
 </body>
 </html>

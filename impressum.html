@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impressum | Kopfkino Wissen</title>
+<meta name="description" content="Impressum und Offenlegung für Kopfkino Wissen: Website und Kanäle auf YouTube, TikTok, Instagram und Facebook.">
+<link rel="canonical" href="https://wissenkopfkino-gif.github.io/impressum.html">
+<style>
+  :root { color-scheme: light dark; --bg: #f6f4ef; --fg: #1d1c1a; --muted: #5f5b53; --accent: #b4441f; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #161513; --fg: #ece8e1; --muted: #a39d92; --accent: #f0875f; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem; }
+  h1 { font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.15; margin: 0 0 1.5rem; }
+  h2 { font-size: 1.1rem; margin: 2rem 0 0.4rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.2rem; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  footer { margin-top: 3rem; font-size: 0.9rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Impressum</h1>
+  <p>Informationen nach § 5 E-Commerce-Gesetz und Offenlegung nach § 25 Mediengesetz.</p>
+
+  <h2>Medieninhaber und Diensteanbieter</h2>
+  <p id="betreiber">Kopfkino Wissen<br>Österreich</p>
+
+  <h2>Kontakt</h2>
+  <p>E-Mail: <a href="mailto:wissenkopfkino@gmail.com">wissenkopfkino@gmail.com</a></p>
+
+  <h2>Gilt für</h2>
+  <ul>
+    <li>diese Website: wissenkopfkino-gif.github.io</li>
+    <li>YouTube: <a href="https://www.youtube.com/@KopfkinoWissen60">@KopfkinoWissen60</a></li>
+    <li>TikTok: <a href="https://www.tiktok.com/@kopfkinowissen60">@kopfkinowissen60</a></li>
+    <li>Instagram: <a href="https://www.instagram.com/kopfkinowissen60/">@kopfkinowissen60</a></li>
+    <li>Facebook: <a href="https://www.facebook.com/profile.php?id=61597748727113">Kopfkino Wissen</a></li>
+  </ul>
+
+  <h2>Unternehmensgegenstand</h2>
+  <p>Erstellung und Veröffentlichung kurzer Wissensvideos.</p>
+
+  <h2>Grundlegende Richtung</h2>
+  <p>Unterhaltsame Vermittlung von belegbarem Allgemeinwissen aus Weltall, Tierwelt, menschlichem Körper, Psychologie, Geschichte, Natur und Technik.</p>
+
+  <h2>Hinweis zur Erstellung</h2>
+  <p>Die Videos entstehen mit Unterstützung künstlicher Intelligenz: Texte werden mit KI vorbereitet und geprüft, die Stimme ist synthetisch. Das Bildmaterial stammt aus lizenzfreien Stockvideo-Datenbanken. Antworten auf Kommentare werden ebenfalls mit KI-Unterstützung verfasst. Hinweise auf Fehler bitte an die oben genannte E-Mail-Adresse.</p>
+
+  <h2>Haftung für Links</h2>
+  <p>Für Inhalte externer Websites, auf die verwiesen wird, sind deren Betreiber verantwortlich. Werden rechtswidrige Inhalte bekannt, wird der Link umgehend entfernt.</p>
+
+  <footer>
+    Stand: Dezember 2026 · <a href="./">Startseite</a> · <a href="datenschutz.html">Datenschutzerklärung</a>
+  </footer>
+</main>
+<script src="betreiber.js"></script>
+<script>
+  // Name und Anschrift stehen in betreiber.js, damit sie nur an einer Stelle gepflegt werden.
+  (function () {
+    var b = window.BETREIBER || {};
+    if (!b.name || !b.adresse || !b.ort) return;
+    var el = document.getElementById("betreiber");
+    el.textContent = "";
+    [b.name, b.adresse, b.ort, "Österreich"].forEach(function (line, i) {
+      if (i) el.appendChild(document.createElement("br"));
+      el.appendChild(document.createTextNode(line));
+    });
+  })();
+</script>
+</body>
+</html>
